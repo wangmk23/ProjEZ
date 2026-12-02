@@ -3,18 +3,18 @@
 <h1>ProjEZ</h1>
 <p><strong>Keep the audience's picture steady while you keep working.</strong></p>
 <p>Windows projection controls · Screen mirroring · Window capture · Freeze and black screen</p>
-<p><a href="README.md">中文</a> · <a href="https://github.com/wangmk23/ProjEZ/releases">Downloads</a> · <a href="docs/BUILD.md">Build instructions</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<p><a href="README.md">中文</a> · <a href="https://github.com/wangmk23/ProjEZ/releases/download/v0.7.8/ProjEZ-0.7.8-windows-x64.zip">Download stable v0.7.8 for Windows x64</a> · <a href="https://github.com/wangmk23/ProjEZ/releases/latest">Latest stable release</a> · <a href="https://github.com/wangmk23/ProjEZ/releases/tag/v0.8.1">Try v0.8.1 pre-release</a> · <a href="docs/BUILD.md">Build instructions</a> · <a href="CHANGELOG.md">Changelog</a></p>
 </div>
 
 > **AI development disclosure:** This product was developed by AI, with its features and improvements guided by user requirements, testing, and feedback.
 
-ProjEZ mirrors your primary display or captures one application onto an extended display. Freeze the audience's frame while using other software on your control display, then resume. A black-screen action temporarily hides the output. On supported Windows 10 2004+ / Windows 11 systems, full-screen mirroring can exclude the ProjEZ control window from capture while keeping it visible on your primary display, and the window can optionally close to the system tray.
+ProjEZ mirrors your primary display or captures one application onto an extended display. Freeze the audience's frame while using other software on your control display, then resume. A black-screen action temporarily hides the output. The pre-release adds text, image and clock layers. On supported Windows 10 2004+ / Windows 11 systems, the pre-release can exclude the ProjEZ control window from capture while keeping it visible on your primary display, and the window can optionally close to the system tray.
 
 <img src="docs/images/projection.png" alt="Projection controls in an empty demonstration state">
 
 ## Quick start
 
-Windows 10 1903+ or Windows 11, x64. Connect a second display and select **Win + P → Extend**. Download and extract a portable package from Releases, or build the source before the first public release. Launch ProjEZ and choose primary-screen mirroring or an application window.
+Windows 10 1903+ or Windows 11, x64. Connect a second display and select **Win + P → Extend**. Download and extract the stable Windows x64 portable package, or follow the build instructions. Launch ProjEZ and choose primary-screen mirroring or an application window.
 
 | Action | Default shortcut |
 | --- | --- |

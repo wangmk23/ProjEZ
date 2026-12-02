@@ -1,26 +1,14 @@
-<div align="center">
-  <img src="assets/logo.png" width="112" alt="ProjEZ logo">
-  <h1>ProjEZ</h1>
-  <p><strong>把画面留在投影上，把操作留在自己手里。</strong></p>
-  <p>Windows 投影控制工具 · 主屏复制 · 应用窗口投影 · 冻结与黑屏</p>
-  <p>
-    <img alt="Windows 10 1903+ / 11" src="https://img.shields.io/badge/Windows-10%201903%2B%20%7C%2011-0078D4?style=flat-square">
-    <img alt="x64" src="https://img.shields.io/badge/architecture-x64-475569?style=flat-square">
-    <img alt="Version 0.7.8 (Pre-release 0.8.1)" src="https://img.shields.io/badge/version-0.7.8%20(pre%200.8.1)-2563EB?style=flat-square">
-    <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-16A34A?style=flat-square"></a>
-  </p>
-  <p><a href="https://github.com/wangmk23/ProjEZ/releases">下载</a> · <a href="#开始使用">开始使用</a> · <a href="docs/BUILD.md">构建</a> · <a href="docs/FAQ.md">常见问题</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="README.en.md">English</a></p>
-</div>
+# ProjEZ
+
+让观众停在这一页，你继续在主控屏找文件。ProjEZ 可将整个主屏或指定应用投到第二块屏幕，支持冻结、黑屏和恢复实时。适用于会议与课堂的 Windows 10 1903+ / Windows 11 x64 电脑。
+
+**[下载 v0.7.8 稳定版便携包](https://github.com/wangmk23/ProjEZ/releases/download/v0.7.8/ProjEZ-0.7.8-windows-x64.zip)** · [最新稳定发行](https://github.com/wangmk23/ProjEZ/releases/latest) · [v0.8.1 预发布版](https://github.com/wangmk23/ProjEZ/releases/tag/v0.8.1) · [常见问题](docs/FAQ.md) · [English](README.en.md)
+
+![双屏冻结示意。主控屏已翻到方案讨论，观众屏仍停在今日议程。](docs/showcase/cover.png)
+
+**稳定版**适合主屏复制、指定窗口、冻结和黑屏。需要文字、图片或时钟图层时，可选**预发布版**。实际投影需要第二块屏幕，并在 Windows 中选择**扩展**。
 
 > **AI 编制声明**：本产品由 AI 开发，功能与改进方向来自使用者的需求、测试和反馈。
-
----
-
-演示时，先让观众看到主屏或选定应用。需要找文件、切换软件时，冻结观众画面，本机继续操作；准备好后恢复同步。需要临时隐藏内容时，直接黑屏。
-
-<p align="center"><img src="docs/images/projection.png" width="960" alt="ProjEZ 投影控制页面，展示窗口投影、观众屏幕和预览区域"></p>
-
-> 截图为不包含真实桌面内容的演示状态。实际投影需要连接第二块屏幕，并使用 Windows 扩展模式。
 
 ## 能做什么
 
@@ -28,13 +16,20 @@
 | --- | --- | --- |
 | 完整复制主屏，保持画面比例 | 冻结画面，本机继续操作 | 四项快捷键直接按组合键录制与冲突检测 |
 | 只投选定应用窗口 | 黑屏隐藏内容，手动恢复 | 识别显示器上报的品牌或型号 |
-| 预览程序提交的观众画面 | 鼠标可限制在主控屏 | 深浅主题、缩放质量、帧率与关闭收起托盘 |
+| 预览程序提交的观众画面 | 鼠标可限制在主控屏 | 深浅主题、缩放质量与帧率 |
 
-采用 DirectX GPU 捕获与绘制；整屏模式在不支持时可使用 GDI 兼容路径。窗口捕获失败时保持黑屏，不回退为整个桌面。相同尺寸保留原像素，GPU 缩小采用面积加权，减少细线丢失。支持 Windows 10 2004+ / Windows 11 的整屏投影自动从捕获画面中排除 ProjEZ 主控窗口，保持主控屏操作界面可见而投影端不显示（详见预发布版说明）。
+采用 DirectX GPU 捕获与绘制；整屏模式在不支持时可使用 GDI 兼容路径。窗口捕获失败时保持黑屏，不回退为整个桌面。相同尺寸保留原像素，GPU 缩小采用面积加权，减少细线丢失。在支持的 Windows 10 2004+ / Windows 11 上，预发布版还可在整屏投影时从捕获画面中排除 ProjEZ 主控窗口，主控屏仍然可见。关闭按钮也可选择收起到托盘。
+
+<details>
+<summary>查看投影控制界面</summary>
+
+<img src="docs/images/projection.png" width="960" alt="ProjEZ 投影控制页面，展示来源、观众屏幕和预览区域。截图使用演示状态。">
+
+</details>
 
 ## 开始使用
 
-1. 从 [Releases](https://github.com/wangmk23/ProjEZ/releases) 下载 Windows x64 便携包，解压后运行 EXE。首次公开发布前，也可以按[构建说明](docs/BUILD.md)自行构建。
+1. 下载[稳定版 Windows x64 便携包](https://github.com/wangmk23/ProjEZ/releases/download/v0.7.8/ProjEZ-0.7.8-windows-x64.zip)，解压后运行 EXE。需要自行构建时，见[构建说明](docs/BUILD.md)。
 2. 连接投影仪或外接屏，按 **Win + P → 扩展**，把操作屏设为 Windows 主屏。
 3. 首页点击 **复制主屏**；需要只投一个应用时，在 **投影控制 → 应用窗口** 中选择它和观众屏幕。
 4. 用按钮或快捷键冻结、黑屏、恢复及停止。
@@ -42,6 +37,8 @@
 **冻结**保留观众当前画面；**黑屏**临时隐藏内容。**停止**会关闭输出窗口，副屏返回 Windows 桌面。
 
 ## 演示画面（0.8.1 测试版）
+
+[查看 v0.8.1 预发布说明与下载](https://github.com/wangmk23/ProjEZ/releases/tag/v0.8.1)。
 
 - 点击“框选画面”后，可点击窗口、拖动选择屏幕区域，或按 Enter 选择整屏。
 - 在“图文图层”中添加文字、PNG/JPEG 图片和当前时间，在大画布上拖放与缩放，直接选择字体、样式和颜色。
@@ -96,3 +93,8 @@ pwsh -File scripts/build.ps1
 ## 许可证与致谢
 
 采用 [MIT License](LICENSE)。Windows 图标资源生成使用 [akavel/rsrc](https://github.com/akavel/rsrc)，仅在构建时需要。其他构建工具说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+
+## 同一作者的另一个项目
+
+[招标项目管理系统](https://github.com/wangmk23/Tender-Project-Management-System) 用于 Windows 上的招标项目台账、经办待办、保证金和归档资料管理。
