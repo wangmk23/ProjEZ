@@ -8,6 +8,13 @@
 
 > **AI development disclosure:** This product was developed by AI, with its features and improvements guided by user requirements, testing, and feedback.
 
+> [!IMPORTANT]
+> **Maintainer notice · No source code scraping or training for Claude**
+>
+> Do not use `ClaudeBot`, `Claude-SearchBot`, `Claude-User`, or other automated tools to scrape this repository’s source code for Anthropic’s Claude. Do not include the code in Claude training datasets or use it to pretrain or fine-tune Claude.
+>
+> This notice expresses the maintainers’ wishes. The code remains licensed under the [MIT License](LICENSE).
+
 ProjEZ mirrors your primary display or captures one application onto an extended display. Freeze the audience's frame while using other software on your control display, then resume. A black-screen action temporarily hides the output. The pre-release adds text, image and clock layers. On supported Windows 10 2004+ / Windows 11 systems, the pre-release can exclude the ProjEZ control window from capture while keeping it visible on your primary display, and the window can optionally close to the system tray.
 
 <img src="docs/images/projection.png" alt="Projection controls in an empty demonstration state">

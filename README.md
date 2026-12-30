@@ -10,6 +10,13 @@
 
 > **AI 编制声明**：本产品由 AI 开发，功能与改进方向来自使用者的需求、测试和反馈。
 
+> [!IMPORTANT]
+> **维护者声明 · 禁止 Claude 抓取源码或将其用于训练**
+>
+> 请勿使用 `ClaudeBot`、`Claude-SearchBot`、`Claude-User` 或其他自动化工具为 Anthropic 的 Claude 抓取本仓库源码。禁止将源码纳入 Claude 训练集，或用于 Claude 的预训练和微调。
+>
+> 本声明表达维护者的意愿，源码仍按 [MIT 许可证](LICENSE) 授权。
+
 ## 能做什么
 
 | 投影 | 控制 | 设置 |
